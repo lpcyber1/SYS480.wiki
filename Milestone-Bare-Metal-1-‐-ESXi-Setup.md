@@ -1,5 +1,7 @@
 ## Documentation
 ### Installing ESXi
+* Created bootable ISO on usb stick, plugged it into my supermicro and proceeded with the ESXi install through virtual console
+
 * 
 
 ## Deliverables
