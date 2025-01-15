@@ -4,6 +4,10 @@
 
 ![image](https://github.com/user-attachments/assets/d8f8de24-edf0-4081-8cb9-968232ee78dd)
 
+* My supermicro has a second storage device so I cleared it and added it as a new VMFS datastore
+
+![image](https://github.com/user-attachments/assets/8f6eebdb-45fc-47c5-a267-989f8d6d983a)
+
 * 
 
 ## Deliverables
