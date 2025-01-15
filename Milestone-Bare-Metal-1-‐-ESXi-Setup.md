@@ -12,3 +12,5 @@
 * Your IP is 10.0.17.100
 
 * browse to or curl champlain.edu 
+
+## Demo Video 
