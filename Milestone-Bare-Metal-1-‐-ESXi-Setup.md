@@ -75,14 +75,25 @@
 
 ![image](https://github.com/user-attachments/assets/28c3b21a-9941-467d-9612-fed2a5b164f0)
 
+* Set IP, DNS, and Gateway
+
+![image](https://github.com/user-attachments/assets/9137bad8-492c-47b5-8fa4-29a39aaaca46)
 
 # Deliverables
-* from xubuntu-wan tracepath to champlain.edu with 4 hops, print out the IP address as well (see switches in video)
+## from xubuntu-wan tracepath to champlain.edu with 4 hops, print out the IP address as well (see switches in video)
 
-* Named xubuntu-wan administrative user
+![image](https://github.com/user-attachments/assets/ebba9979-7a3a-4f20-88a3-bd813c6d1d71)
 
-* Your IP is 10.0.17.100
+## Named xubuntu-wan administrative user
 
-* browse to or curl champlain.edu 
+![image](https://github.com/user-attachments/assets/82f819f9-385c-455c-bb07-f523d9b07dcc)
 
-## Demo Video 
+## Your IP is 10.0.17.100
+
+![image](https://github.com/user-attachments/assets/f8ab6f2f-87cd-4bcd-a93b-e9bc7e406fd2)
+
+## browse to or curl champlain.edu 
+
+![image](https://github.com/user-attachments/assets/8f1e694a-c77f-4118-8b0c-ba7916da501a)
+
+# Demo Video 
