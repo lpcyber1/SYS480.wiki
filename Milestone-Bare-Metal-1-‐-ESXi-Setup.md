@@ -13,7 +13,68 @@
 
 ![image](https://github.com/user-attachments/assets/8f6eebdb-45fc-47c5-a267-989f8d6d983a)
 
-* 
+* Created a new standard virtual switch called 480-WAN and created a new port group for it as well
+
+![image](https://github.com/user-attachments/assets/02978c09-1897-4f3a-83fc-4b48dfc370ad)
+
+![image](https://github.com/user-attachments/assets/2b0cefa9-4a0d-4017-aff9-88c43b15fbbc)
+
+### Creating Base VMS 
+* I downloaded all of the necessary ISOs needed so far and created a folder in my datastore for them
+
+![image](https://github.com/user-attachments/assets/f770ee83-b41b-4c16-8b96-06817a4c5742)
+
+* Moved on to creating pfsense base VM
+
+![image](https://github.com/user-attachments/assets/749d5274-cdef-4e54-a1ed-e0b4b8edf59d)
+
+* Went through install, created GPT root partition, powered down and removed cdrom. Took snapshot
+
+![image](https://github.com/user-attachments/assets/359d087b-ef0a-4bff-afb2-825d9deed479)
+
+* Decided to make vyos base VM next as it is needed for my prod VM 480-fw
+
+![image](https://github.com/user-attachments/assets/75921bc1-7abe-4cdd-bad8-b475041d8172)
+
+* Went through the basic image install, rebooted, then deleted any hw-id
+
+![image](https://github.com/user-attachments/assets/7079fde7-189d-4132-9ea6-5956aa50115d)
+
+* Powered down, removed cdrom, took base snapshot
+
+![image](https://github.com/user-attachments/assets/efbbab3f-d849-4445-952e-4f2a5b3085e4)
+
+### Creating Production VMs
+### 480-fw
+* Created 480-fw with the following settings 
+
+![image](https://github.com/user-attachments/assets/d78034ad-5495-472b-8d56-1c02bdee892a)
+
+* Went through vyos install then assigned interface IPs
+
+![image](https://github.com/user-attachments/assets/163b6faf-89b6-4b43-8439-37efd1330704)
+
+* Created static route to navigate traffic to Freeman gateway
+
+![image](https://github.com/user-attachments/assets/db30e916-034a-417b-ae38-7455ceba69c3)
+
+* Set DNS settings
+
+![image](https://github.com/user-attachments/assets/d5a1a5a1-1c20-46e3-89a4-f3712c8088d0)
+
+* Created NAT source rule
+
+![image](https://github.com/user-attachments/assets/1c16f0f8-65ac-4c74-bf41-6530863a994a)
+
+### xubuntu-wan
+* Created VM with the following settings
+
+![image](https://github.com/user-attachments/assets/41f878b3-66ed-429f-8abf-e30e7ac741b5)
+
+* Started install setting hostname to `xubuntu-wan` and my sudo user
+
+![image](https://github.com/user-attachments/assets/28c3b21a-9941-467d-9612-fed2a5b164f0)
+
 
 # Deliverables
 * from xubuntu-wan tracepath to champlain.edu with 4 hops, print out the IP address as well (see switches in video)
