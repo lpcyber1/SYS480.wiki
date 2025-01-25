@@ -6,6 +6,7 @@
 
 * Set my network settings as shown below
 
+![image](https://github.com/user-attachments/assets/8982570d-8e56-41c8-b039-743a2568aafa)
 
 ## vSphere Environment
 ### Adding second datastore
