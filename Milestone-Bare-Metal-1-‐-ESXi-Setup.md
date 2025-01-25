@@ -98,3 +98,4 @@
 ![image](https://github.com/user-attachments/assets/8f1e694a-c77f-4118-8b0c-ba7916da501a)
 
 # Demo Video 
+## [SYS480 - Milestone 1](https://drive.google.com/file/d/1uJQO24Hxe17nCHFPNS4E0Trba2-6Fb7g/view?usp=drive_link)
