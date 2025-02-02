@@ -14,8 +14,22 @@
 
 ![image](https://github.com/user-attachments/assets/002a6327-2c9c-48f1-b45f-8367cf8b8783)
 
-* After the updates 
 ## Installing VMware Tools
+* After the updates, I moved on to installing VMware Tools. I mounted the installer through the ESXi Host Client and ran it. 
+
+![image](https://github.com/user-attachments/assets/caef2394-3401-4111-8251-79fbacb7c691)
+
+![image](https://github.com/user-attachments/assets/a19a7d05-23de-406b-ad17-1df9b1f941fc)
+
+## SysPrep and unattend file
+* First, I ran the commands from the file listed in the lab document to install other important features like ssh and configuring the proper settings.
+
+![image](https://github.com/user-attachments/assets/5994da1d-786b-483e-b3de-aea5bbaa0dca)
+
+* Generated an autounattend.xml file then ran the sysprep tool to generalize the system and sysprep it. After it shutdown, I removed cdrom and set it to host device.
+
+![image](https://github.com/user-attachments/assets/62d59169-1e38-4334-9468-76fbe24f5758)
+
 
 # DC1 Setup
 ## 
