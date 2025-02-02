@@ -21,6 +21,8 @@
 
 ![image](https://github.com/user-attachments/assets/a19a7d05-23de-406b-ad17-1df9b1f941fc)
 
+* I also ran `sudo apt install open-vm-tools-desktop` then `sudo reboot` to install VMware tools on my xubuntu-wan VM. 
+
 ## SysPrep and unattend file
 * First, I ran the commands from the file listed in the lab document to install other important features like ssh and configuring the proper settings.
 
@@ -37,4 +39,24 @@
 ![image](https://github.com/user-attachments/assets/9c12088f-4820-4825-96cf-3a4bd9665a46)
 
 ## AD Setup
-* Used xubuntu-wan to ssh in.
+* Used xubuntu-wan to ssh in, to first add AD I followed [Installing AD DS by Using Windows PowerShell](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/install-active-directory-domain-services--level-100-#BKMK_Params) and [Active Directory PS Module](https://learn.microsoft.com/en-us/powershell/scripting/learn/ps101/03-discovering-objects?view=powershell-5.1#active-directory) for resources on the following commands
+
+![image](https://github.com/user-attachments/assets/5c5374b3-98df-468e-9948-4f03846eb1b5)
+
+* Then ran this command to create my domain's forest
+
+![image](https://github.com/user-attachments/assets/ef994f97-729f-4ad3-98ee-864ea60eaa9f)
+
+* Created a DNS Primary zone 
+
+![image](https://github.com/user-attachments/assets/f2b688f2-ec0a-41d7-91a8-c60fa06adbc8)
+
+* Added DNS next
+
+![image](https://github.com/user-attachments/assets/ca59b163-09a4-43dc-a9e6-68c20d9c031d)
+
+* Created my Domain Admin account next
+
+![image](https://github.com/user-attachments/assets/fcebd27d-cb72-4fe2-9633-f5b30026406c)
+
+* 
