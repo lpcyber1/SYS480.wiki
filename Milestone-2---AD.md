@@ -59,4 +59,20 @@
 
 ![image](https://github.com/user-attachments/assets/fcebd27d-cb72-4fe2-9633-f5b30026406c)
 
-* 
+* Ran the following commands to create A records with PTR 
+
+![image](https://github.com/user-attachments/assets/ca567b0c-0549-4682-abb0-6bd391893a88)
+
+* Followed [this](https://tsplus.net/how-to-enable-remote-desktop-on-windows-server-2022/) for how to enable rdp
+
+![image](https://github.com/user-attachments/assets/4ad4d5bf-22e9-4e31-8a03-49f592daa572)
+
+* Installed DHCP
+
+![image](https://github.com/user-attachments/assets/ee325bed-e377-468b-b418-c2a6ef09ddd9)
+
+* Created the scope with the commands below adding the scope settings for DNS server, gateway, and domain name
+
+![image](https://github.com/user-attachments/assets/49ba6e02-f739-4a1a-9cdc-5ac1662426dd)
+
+
