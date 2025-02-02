@@ -67,6 +67,7 @@
 
 ![image](https://github.com/user-attachments/assets/4ad4d5bf-22e9-4e31-8a03-49f592daa572)
 
+## DHCP
 * Installed DHCP
 
 ![image](https://github.com/user-attachments/assets/ee325bed-e377-468b-b418-c2a6ef09ddd9)
