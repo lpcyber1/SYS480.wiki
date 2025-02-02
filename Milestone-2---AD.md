@@ -26,10 +26,15 @@
 
 ![image](https://github.com/user-attachments/assets/5994da1d-786b-483e-b3de-aea5bbaa0dca)
 
-* Generated an autounattend.xml file then ran the sysprep tool to generalize the system and sysprep it. After it shutdown, I removed cdrom and set it to host device.
+* Generated an autounattend.xml file then ran the sysprep tool to generalize the system and sysprep it. After it shutdown, I removed cdrom and took base snapshot.
 
 ![image](https://github.com/user-attachments/assets/62d59169-1e38-4334-9468-76fbe24f5758)
 
-
 # DC1 Setup
-## 
+## Network Settings
+* Set the IP, gateway, and DNS settings as follows. Moved on to ssh from Xubuntu-WAN for AD.
+
+![image](https://github.com/user-attachments/assets/9c12088f-4820-4825-96cf-3a4bd9665a46)
+
+## AD Setup
+* Used xubuntu-wan to ssh in.
