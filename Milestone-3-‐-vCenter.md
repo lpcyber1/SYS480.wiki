@@ -13,4 +13,4 @@
 
 ![image](https://github.com/user-attachments/assets/946b9e9c-aa3b-4f27-a5b7-b45ede38751f)
 
-* 
+* After a lot of troubles, I had to copy over the 
