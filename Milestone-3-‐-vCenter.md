@@ -42,8 +42,10 @@
 
 ![image](https://github.com/user-attachments/assets/6e889acd-8efb-461b-98ba-23ea291aaa76)
 
-* Ready to finish stage 1, click finish
+* Ready to finish stage 1, click finish and monitor the progress bar
 
 ![image](https://github.com/user-attachments/assets/4521a9e1-b532-4706-a4ac-05b7d8219d17)
+
+![image](https://github.com/user-attachments/assets/e6936c0f-874b-4807-8f01-5153135d45bd)
 
 * 
