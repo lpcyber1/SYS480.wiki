@@ -13,11 +13,7 @@
 
 ![image](https://github.com/user-attachments/assets/946b9e9c-aa3b-4f27-a5b7-b45ede38751f)
 
-* I was having a lot of errors due to the one below trying to run the installer
-
-![image](https://github.com/user-attachments/assets/b3681d52-f350-4f00-8252-42c476edc569)
-
-* I found this [resource](https://github.com/getcursor/cursor/issues/1683) helped (I think) by running `sysctl -w kernel.apparmor_restrict_unprivileged_userns=0` and `sudo systemctl restart apparmor.service`. I finally ran the `./installer`
+* I ran the `./installer`
 
 ![image](https://github.com/user-attachments/assets/685b003d-e64a-465f-820d-7a94f95b927b)
 
