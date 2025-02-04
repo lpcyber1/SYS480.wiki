@@ -8,11 +8,11 @@
 
 * Mounted the VCSA to my DC1 VM because the xubuntu VM was throwing errors I couldn't fix
 
-![image](https://github.com/user-attachments/assets/946b9e9c-aa3b-4f27-a5b7-b45ede38751f)
+![image](https://github.com/user-attachments/assets/b6d416ea-b43a-48cb-8fe9-982d28e7f4cd)
 
-* I ran the `./installer` from file explorer with the following settings (some screenshots show xubuntu still because I didn't realize it didn't work until after the fact but the options would still be the same)
+* I ran the installer from file explorer with the following settings (some screenshots show xubuntu still because I didn't realize it didn't work until after the fact but the options would still be the same)
 
-![image](https://github.com/user-attachments/assets/685b003d-e64a-465f-820d-7a94f95b927b)
+![image](https://github.com/user-attachments/assets/d8696e51-6b01-425a-b87e-66268d297d7d)
 
 * From here, select `Install`, `Next`, check box to agree
 
