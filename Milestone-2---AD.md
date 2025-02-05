@@ -17,8 +17,6 @@
 ## Installing VMware Tools
 * After the updates, I moved on to installing VMware Tools. I mounted the installer through the ESXi Host Client and ran it. 
 
-![image](https://github.com/user-attachments/assets/caef2394-3401-4111-8251-79fbacb7c691)
-
 ![image](https://github.com/user-attachments/assets/a19a7d05-23de-406b-ad17-1df9b1f941fc)
 
 * I also ran `sudo apt install open-vm-tools-desktop` then `sudo reboot` to install VMware tools on my xubuntu-wan VM. 
