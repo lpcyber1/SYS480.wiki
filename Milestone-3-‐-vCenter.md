@@ -14,6 +14,8 @@
 
 ![image](https://github.com/user-attachments/assets/d8696e51-6b01-425a-b87e-66268d297d7d)
 
+## Part1
+
 * From here, select `Install`, `Next`, check box to agree
 
 ![image](https://github.com/user-attachments/assets/29152b52-10d2-46ee-b11b-0506f4b3086a)
@@ -48,4 +50,21 @@
 
 ![image](https://github.com/user-attachments/assets/e6936c0f-874b-4807-8f01-5153135d45bd)
 
-* 
+## Part 2
+* Clicked `Next`
+
+![image](https://github.com/user-attachments/assets/eed04691-bf9c-4a5a-8faa-152b0d2d6285)
+
+* Selected to sync time with a server and entered the following option
+
+![image](https://github.com/user-attachments/assets/78c64ff8-3f0b-41c0-99cf-afca90d8e2b5)
+
+* Created my local domain and set the administrator password
+
+![image](https://github.com/user-attachments/assets/81baee9d-25c3-4352-8596-2fe37cd1010e)
+
+* I clicked do not participate in CEIP and then finish
+
+![image](https://github.com/user-attachments/assets/963e0c18-ff85-4758-a53c-8b9ffdeb3947)
+
+![image](https://github.com/user-attachments/assets/bec5fd24-502f-4220-892e-1090c8d4e46d)
