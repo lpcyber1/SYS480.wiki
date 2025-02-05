@@ -68,3 +68,7 @@
 ![image](https://github.com/user-attachments/assets/963e0c18-ff85-4758-a53c-8b9ffdeb3947)
 
 ![image](https://github.com/user-attachments/assets/bec5fd24-502f-4220-892e-1090c8d4e46d)
+
+* Browse to the url or IP of the instance after the stage 2 install is complete
+
+![image](https://github.com/user-attachments/assets/0bd43a39-8882-4403-ad1d-e86218445a64)
