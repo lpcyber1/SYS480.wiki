@@ -72,3 +72,41 @@
 * Browse to the url or IP of the instance after the stage 2 install is complete
 
 ![image](https://github.com/user-attachments/assets/0bd43a39-8882-4403-ad1d-e86218445a64)
+
+* Select you vcenter instance and then click `Actions` then click `New Datacenter`
+
+![image](https://github.com/user-attachments/assets/e68acb3f-8599-474f-80b7-b4c0d8128890)
+
+* Called it the name of my super
+
+![image](https://github.com/user-attachments/assets/f764bda5-5aa1-45e0-baf4-26237a67ae6e)
+
+* Click on the new datacenter then click `Add Host`, entered the name of my super that resolves to its IP
+
+![image](https://github.com/user-attachments/assets/04b3ff38-6f2b-4359-9fbd-bb142e696ee1)
+
+* Entered the root user and password to authenticate
+
+![image](https://github.com/user-attachments/assets/2b81e965-6467-4cb1-bd2a-ab45a763b28e)
+
+* Here is a summary that it was able to connect and discover my VMs
+
+![image](https://github.com/user-attachments/assets/79571b87-5fcc-49b9-b3cb-8d4dbe08486c)
+
+* Found a license on github that worked so I assigned it
+
+![image](https://github.com/user-attachments/assets/68ce0adc-c9ff-4dbf-8aec-f29d595d5831)
+
+* Here is the rest of the options I selected 
+
+![image](https://github.com/user-attachments/assets/84ae6114-7389-476c-9a03-45aa1397f4d8)
+
+![image](https://github.com/user-attachments/assets/7a75673b-3e23-4265-9252-8b10515dbaf4)
+
+![image](https://github.com/user-attachments/assets/d7ad892a-3fe5-4317-bec3-7109741869b8)
+
+![image](https://github.com/user-attachments/assets/0404518b-32f8-45ce-be90-4760224db117)
+
+* Browsed to the management console to stage and install updates
+
+![image](https://github.com/user-attachments/assets/6d12a882-8203-49af-9c56-dbdb88b73002)
