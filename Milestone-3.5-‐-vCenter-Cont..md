@@ -30,4 +30,21 @@
 
 ![image](https://github.com/user-attachments/assets/b9f11a0a-87b4-44ff-ac57-708d75ccb486)
 
-* 
+* Browse back to the `Administration` and SSO `Configuration` tab, then click `Identity Sources` then `Add` 
+
+![image](https://github.com/user-attachments/assets/23d4a66f-363f-48ff-9e02-869ba2120bc1)
+
+* Also, click on `Users and Groups` then click on `Administrators` and `Edit`
+
+![image](https://github.com/user-attachments/assets/e907fe62-fa1c-45b4-8362-de2212544a72)
+
+* Switch the domain to your Windows domain, then search for either a group or user you want to add to the vCenter Administrators group. When done click `Save`
+
+![image](https://github.com/user-attachments/assets/b2d62189-9dfe-403e-9e03-a6579e4e4ed4)
+
+* Finally, sign in with your domain admin account
+
+![image](https://github.com/user-attachments/assets/59aed5e3-dbda-44a1-abc6-6c4b4aa7d527)
+
+
+
