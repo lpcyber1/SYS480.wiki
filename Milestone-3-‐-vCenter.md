@@ -110,3 +110,6 @@
 * Browsed to the management console to stage and install updates
 
 ![image](https://github.com/user-attachments/assets/6d12a882-8203-49af-9c56-dbdb88b73002)
+
+# Deliverable
+## [Milestone 3 - vCenter](https://drive.google.com/file/d/1yyh971gKOztTu_v35XzViEpmP5qkOHww/view?usp=sharing)
