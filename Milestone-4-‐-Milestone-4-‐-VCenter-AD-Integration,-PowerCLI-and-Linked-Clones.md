@@ -27,7 +27,19 @@
 
 ![image](https://github.com/user-attachments/assets/f745c736-a89a-472f-a330-bb8a9cc54c13)
 
-* Create a user that will be used for ssh into all machines and add them to the sudo group
+* Create a deployer user that will be used for ssh into all machines and add them to the sudo group
+
+![image](https://github.com/user-attachments/assets/5d6df818-2d46-4b74-8270-12772b2273e1)
+
+* Added deployer user in my domain to Domain Admins group
+
+![image](https://github.com/user-attachments/assets/53c30300-9fc9-4daa-a3c1-fc30abe9a7b9)
+
+* Created inventory file and tested connection to DC1-Liam
+
+![image](https://github.com/user-attachments/assets/4b8e3fe0-47da-4b4c-9787-5916fb364e6b)
+
+* 
 
 ## Base VM Setup
 
