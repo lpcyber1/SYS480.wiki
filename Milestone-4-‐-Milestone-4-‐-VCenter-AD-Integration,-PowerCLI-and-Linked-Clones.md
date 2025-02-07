@@ -41,6 +41,23 @@
 
 ## Base VM Setup
 ### Xubuntu Base
+* Created Xubuntu base vm, thin provision of course
+
+![image](https://github.com/user-attachments/assets/8cbb6ee2-f3d2-4e73-b461-dc5a75e5dc82)
+
+* Went through the installer
+
+![image](https://github.com/user-attachments/assets/20d54004-e919-47cd-b243-484c2796d0f8)
+
+* Set deployer account password and hostname
+
+![image](https://github.com/user-attachments/assets/ad31bd02-0a9a-499d-ad02-d45aea2956e8)
+
+* Finished install
+
+![image](https://github.com/user-attachments/assets/b927dd83-9141-4589-bf6f-c6fc7d60baef)
+
+* Ran sealer script
 
 
 ### Vyos Base
