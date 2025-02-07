@@ -39,9 +39,13 @@
 
 ![image](https://github.com/user-attachments/assets/4b8e3fe0-47da-4b4c-9787-5916fb364e6b)
 
-* 
-
 ## Base VM Setup
+### Xubuntu Base
+
+
+### Vyos Base
+
+### DC Base
 
 # Deliverables
 ##
