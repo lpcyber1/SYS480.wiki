@@ -59,6 +59,8 @@
 ## Deliverable 2
 ### Shows you are signed into a named administrator
 
+![image](https://github.com/user-attachments/assets/9e69d7e6-63e8-4755-a184-3a62e9e0f9f1)
+
 ## Video
 ### 
 
