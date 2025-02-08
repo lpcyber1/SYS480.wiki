@@ -47,4 +47,18 @@
 ![image](https://github.com/user-attachments/assets/59aed5e3-dbda-44a1-abc6-6c4b4aa7d527)
 
 
+# Deliverables
+## Deliverable 1
+### Your current vCenter summary page including version (your’s should show an 8.X version that proves you completed an update)
+
+
+### Summary page that shows active licensing
+
+![image](https://github.com/user-attachments/assets/400beb91-13cb-4877-aaa3-0b993d5ee4fc)
+
+## Deliverable 2
+### Shows you are signed into a named administrator
+
+## Video
+### 
 
