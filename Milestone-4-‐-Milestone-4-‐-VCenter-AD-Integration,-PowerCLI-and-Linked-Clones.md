@@ -59,10 +59,26 @@
 
 * Ran sealer script
 
+![image](https://github.com/user-attachments/assets/9edadb14-2587-411f-b6c8-ebcfa1ab438a)
+
+* Shut down VM with `sudo shutdown -h now`, then took snapshot named `Base`
+
+![image](https://github.com/user-attachments/assets/8364bd15-5b03-4e61-94da-9c6795b438b6)
 
 ### Vyos Base
+* Created base VM
 
-### DC Base
+![image](https://github.com/user-attachments/assets/e4d268a2-955a-4cd1-9260-21ccaf96af53)
+
+* Went through basic image install, rebooted, then deleted any hw-id
+
+![image](https://github.com/user-attachments/assets/8d088f45-67be-4110-9e10-d7a4d0d31967)
+
+* Powered down, removed cdrom, took `Base` snapshot
+
+![image](https://github.com/user-attachments/assets/507e5f84-bd3b-4af6-922f-d4488d01a641)
 
 # Deliverables
-##
+## Technical Deliverables
+
+## Milestone Proof
