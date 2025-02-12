@@ -78,6 +78,14 @@
 
 ![image](https://github.com/user-attachments/assets/507e5f84-bd3b-4af6-922f-d4488d01a641)
 
+### DC Base
+* Used a little menu script I wrote to create the inital temp VM 
+
+![image](https://github.com/user-attachments/assets/b3ea181f-45f1-4f1e-8ec2-5e86bd3fe607)
+
+![image](https://github.com/user-attachments/assets/0b1a8f7a-9619-4281-8e30-d70244223e59)
+
+
 # Deliverables
 ## Technical Deliverables
 
