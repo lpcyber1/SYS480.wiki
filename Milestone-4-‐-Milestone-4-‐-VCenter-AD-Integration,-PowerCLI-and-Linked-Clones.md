@@ -85,6 +85,10 @@
 
 ![image](https://github.com/user-attachments/assets/0b1a8f7a-9619-4281-8e30-d70244223e59)
 
+![image](https://github.com/user-attachments/assets/975a10f3-ee36-48d6-8b98-557e80c54dfa)
+
+* Created a full clone to be used as my Windows Server 2022 base VM
+
 
 # Deliverables
 ## Technical Deliverables
