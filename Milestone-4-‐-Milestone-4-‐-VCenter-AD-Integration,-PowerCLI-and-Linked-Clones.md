@@ -101,5 +101,10 @@
 
 # Deliverables
 ## Technical Deliverables
+### Show the extracted base VMs from vyos, dc1, and ubuntu.  Show the code you used to perform that extraction with a sample run.
+
+
+### Show the running linked clones. It should pick up a DHCP ip address on 480-WAN
+
 
 ## Milestone Proof
