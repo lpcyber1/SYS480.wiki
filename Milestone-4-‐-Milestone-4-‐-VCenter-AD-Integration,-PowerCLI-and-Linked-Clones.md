@@ -89,6 +89,15 @@
 
 * Created a full clone to be used as my Windows Server 2022 base VM
 
+![image](https://github.com/user-attachments/assets/2563f35d-984e-4c60-ac9f-7d90edf6b0f6)
+
+* Deleted the temp VM
+
+![image](https://github.com/user-attachments/assets/98f9db1d-23a2-438a-9b32-1dabc308da11)
+
+* Took Base snapshot for DC base VM
+
+![image](https://github.com/user-attachments/assets/c94d8ef0-5598-40fe-94a5-55a6b3644f27)
 
 # Deliverables
 ## Technical Deliverables
