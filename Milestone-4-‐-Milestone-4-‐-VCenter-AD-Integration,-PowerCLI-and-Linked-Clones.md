@@ -103,6 +103,11 @@
 ## Technical Deliverables
 ### Show the extracted base VMs from vyos, dc1, and ubuntu.  Show the code you used to perform that extraction with a sample run.
 
+![image](https://github.com/user-attachments/assets/b45cc698-2b78-47c2-94f6-4cb995664db1)
+
+![image](https://github.com/user-attachments/assets/248f6897-ab52-4707-9e8e-843c5f0a3770)
+
+![image](https://github.com/user-attachments/assets/39a0e2e8-44c0-4fe6-b990-f24ccd63d368)
 
 ### Show the running linked clones. It should pick up a DHCP ip address on 480-WAN
 
