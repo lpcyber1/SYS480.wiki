@@ -111,5 +111,10 @@
 
 ### Show the running linked clones. It should pick up a DHCP ip address on 480-WAN
 
+![image](https://github.com/user-attachments/assets/6b2827f3-4068-4162-9502-9816328d2f47)
+
+![image](https://github.com/user-attachments/assets/b5ad4d06-cdc0-4665-9075-2fddcbaa36e3)
+
+![image](https://github.com/user-attachments/assets/105c5d3d-0ce1-4c38-b019-9a9171431478)
 
 ## [Milestone Proof](https://drive.google.com/file/d/1rwOxrXMoll1sLRBAP5l9N2blfG_5wdJU/view?usp=sharing)
