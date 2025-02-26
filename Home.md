@@ -10,3 +10,5 @@
 
 ## [Milestone 4 - Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones](https://github.com/lpcyber1/SYS480/wiki/Milestone-4-%E2%80%90-Milestone-4-%E2%80%90-VCenter-AD-Integration,-PowerCLI-and-Linked-Clones)
 
+## [Milestone 5 - 480-utils.psm1](https://github.com/lpcyber1/SYS480/wiki/Milestone-5-%E2%80%90-480utils.psm1)
+
