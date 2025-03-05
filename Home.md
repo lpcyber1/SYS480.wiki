@@ -12,3 +12,4 @@
 
 ## [Milestone 5 - 480-utils.psm1](https://github.com/lpcyber1/SYS480/wiki/Milestone-5-%E2%80%90-480utils.psm1)
 
+## [Milestone 6 - Blue Network and vyos Provisioning with Ansible](https://github.com/lpcyber1/SYS480/wiki/Milestone-6-%E2%80%90-Blue-Network-and-vyos-Provisioning-with-Ansible)
