@@ -27,6 +27,13 @@
 ![image](https://github.com/user-attachments/assets/899a3d72-ee26-48d0-bda7-19d9af8adbef)
 
 # Ansible Ping
+* Installed Ansible 
+
+![image](https://github.com/user-attachments/assets/b16ab4ed-4d4b-49ab-9f23-de01bcd28863)
+
+![image](https://github.com/user-attachments/assets/95971dd1-c04a-47ab-be73-2ad74e462aef)
+
+* Created inventory file
 
 
 # Vyos Configurations
