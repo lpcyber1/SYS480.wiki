@@ -10,11 +10,21 @@
 # blueX-fw and more utility functions
 * Used cloning function to create blue1-fw
 
+![image](https://github.com/user-attachments/assets/a236ac5e-f236-4b41-b696-9f6d01cbc859)
+
+* Used powering on function to start it 
+
+![image](https://github.com/user-attachments/assets/b9a9da26-f4ed-4730-ab88-a444a6e3f752)
+
+![image](https://github.com/user-attachments/assets/eaa7bbf5-255c-42fd-a75a-386db4e2003e)
+
 * Code for setting network
+
+![image](https://github.com/user-attachments/assets/5e7b8baa-2d3e-4b4d-86db-dc515fb19fb3)
 
 * Used the function to change the blue1-fw network
 
-
+![image](https://github.com/user-attachments/assets/899a3d72-ee26-48d0-bda7-19d9af8adbef)
 
 # Ansible Ping
 
