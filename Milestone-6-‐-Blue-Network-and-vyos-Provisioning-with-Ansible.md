@@ -35,6 +35,15 @@
 
 * Created inventory file
 
+![image](https://github.com/user-attachments/assets/85f6555f-2762-454f-bcf7-c9f446de725d)
+
+* Able to ping all hosts
+
+![image](https://github.com/user-attachments/assets/6b7fd231-31c5-4f6d-aa1b-baf4a3461cb1)
+
+![image](https://github.com/user-attachments/assets/7a67abdf-0fd4-4b44-aff0-3af95f4e771d)
+
+![image](https://github.com/user-attachments/assets/3d4655df-69f2-4391-9a86-379923545e5c)
 
 # Vyos Configurations
 
