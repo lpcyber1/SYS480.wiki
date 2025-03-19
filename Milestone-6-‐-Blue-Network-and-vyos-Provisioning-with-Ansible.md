@@ -71,6 +71,8 @@
 
 * Here I have run the playbook
 
+![image](https://github.com/user-attachments/assets/8af1e081-6549-4443-87f6-72971dcaf34e)
+
 * Output of `Get-IP` post Ansible playbook
 
 
