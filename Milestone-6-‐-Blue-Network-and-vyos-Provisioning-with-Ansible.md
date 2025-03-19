@@ -46,6 +46,32 @@
 ![image](https://github.com/user-attachments/assets/3d4655df-69f2-4391-9a86-379923545e5c)
 
 # Vyos Configurations
+## blue1-fw configuration 
+* First, in order to install open-vm-tools (VMWare tools) I needed to add the Debian package repository with 
+
+`echo "deb http://deb.debian.org/debian bookworm main contrib non-free" | sudo tee /etc/apt/sources.list.d/debian.list`
+
+* Next, I did the bare minimum to allow myself to resolve DNS and get internet. 
+
+![image](https://github.com/user-attachments/assets/a503db18-41a1-4cc8-9ebc-91b3e609abc2)
+
+![image](https://github.com/user-attachments/assets/8c85fc68-9bc2-4677-a894-56ac56bd6b98)
+
+* Set the ssh listen-address to accept any
+
+![image](https://github.com/user-attachments/assets/d87f3d65-8716-4fc8-ad6e-a4fc671709e8)
+
+* Here is me running my `Get-IP` function prior to running the ansible playbook
+
+![image](https://github.com/user-attachments/assets/35e6ad54-f2cc-4916-9edd-59971914da7c)
+
+* Snapshot just in case
+
+![image](https://github.com/user-attachments/assets/ef8e9315-52a3-498f-aea7-a0c701a6e413)
+
+* Here I have run the playbook
+
+* Output of `Get-IP` post Ansible playbook
 
 
 # Deliverables
