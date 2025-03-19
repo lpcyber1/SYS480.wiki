@@ -69,14 +69,14 @@
 
 ![image](https://github.com/user-attachments/assets/ef8e9315-52a3-498f-aea7-a0c701a6e413)
 
-* Here I have run the playbook
+* Here I have run the playbook (It says it fails to leave and shutdown because the connection is broken by the reboot command)
 
-![image](https://github.com/user-attachments/assets/8af1e081-6549-4443-87f6-72971dcaf34e)
+![image](https://github.com/user-attachments/assets/e96eb653-0d5c-46c2-825f-8a63006e9828)
+
+![image](https://github.com/user-attachments/assets/4ff4a9f4-c2de-4ce5-bc96-b2dc9bcb6a2d)
 
 * Output of `Get-IP` post Ansible playbook
 
-
-# Deliverables
-
+![image](https://github.com/user-attachments/assets/da5a649c-4d77-4064-ae54-a787d0efcb91)
 
 # Demo Video
