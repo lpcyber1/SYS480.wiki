@@ -6,9 +6,9 @@
 ![image](https://github.com/user-attachments/assets/5b4738fe-f2ae-495e-ace9-6ab442358e31)
 
 # DHCP on fw-blue1 and a static (or dynamic) route on 480-fw
-* Command to create static route on 480-fw `set protocol static route 10.0.5.0/24 next-hop 10.0.5.2`
+* Command to create static route on 480-fw `set protocol static route 10.0.5.0/24 next-hop 10.0.17.200`
 
-![image](https://github.com/user-attachments/assets/d5d566d0-1b35-40f9-bbde-bc60e47200df)
+![image](https://github.com/user-attachments/assets/ed008085-aef7-4d2e-a2b3-b800490128d0)
 
 * Wrote a playbook to create the dhcp config on blue1-fw and ran it
 
