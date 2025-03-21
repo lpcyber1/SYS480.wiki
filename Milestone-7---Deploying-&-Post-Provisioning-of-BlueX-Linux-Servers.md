@@ -1,4 +1,4 @@
-# Create a Rocky 9 Base VM
+# Create a Rocky 9 and Ubuntu 24.04 Base VM 
 * Downloaded a Rocky 9.5 iso and created the base VM with the sealer script with a deployer account
 
 ![image](https://github.com/user-attachments/assets/a1c51f86-81c4-4fb1-8436-e64ca728fc2c)
@@ -20,6 +20,7 @@
 
 # Post Provisioning Rocky-1-3 with Ansible
 
-# Post Provisioning Ubuntu 1-2 with Ansible
 
-# 
+
+
+# Post Provisioning Ubuntu 1-2 with Ansible
