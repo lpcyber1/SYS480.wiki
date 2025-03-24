@@ -45,6 +45,9 @@
 ![image](https://github.com/user-attachments/assets/66f7a742-a89d-4a44-b5d1-e7647fdd9c47)
 
 * Created an ssh key on the deployer account with `ssh-keygen -t rsa -b 4096 "deployer@xubuntu-wan"`
+
+![image](https://github.com/user-attachments/assets/fcd9c596-2c52-4852-a04e-c476b7213103)
+
 # Rocky Playbook
 
 
