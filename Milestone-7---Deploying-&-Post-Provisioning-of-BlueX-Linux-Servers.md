@@ -18,9 +18,19 @@
 
 ![image](https://github.com/user-attachments/assets/7f94be51-99ad-41ad-9811-3beb90d948db)
 
+# Setting up the Rocky and Ubuntu VMs
+* Used my 480-utils module to create the 3 clones Rocky1, Rocky2, and Rocky3
+
+![image](https://github.com/user-attachments/assets/498cda35-5a2c-4f87-8f8f-3bee0c2545f2)
+
+* Used my 480-utils module to create the 2 clones Ubuntu1 and Ubuntu2
+
+![image](https://github.com/user-attachments/assets/87d61fdb-a0bd-446f-9fc2-906c93cb8720)
+
+![image](https://github.com/user-attachments/assets/4702a5de-bbf5-49ef-8f0a-e37a01987074)
+
+* Used PowerCLI to turn them all on and put them on the Blue network
+
+
+
 # Post Provisioning Rocky-1-3 with Ansible
-
-
-
-
-# Post Provisioning Ubuntu 1-2 with Ansible
