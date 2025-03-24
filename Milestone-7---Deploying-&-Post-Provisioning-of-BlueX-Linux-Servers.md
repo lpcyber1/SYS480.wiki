@@ -31,6 +31,21 @@
 
 * Used PowerCLI to turn them all on and put them on the Blue network
 
+![image](https://github.com/user-attachments/assets/25b5c2f1-ef1a-471c-a2ad-5753a5defe8b)
+
+![image](https://github.com/user-attachments/assets/5f393466-4fef-49ce-ab28-9c071aca65c8)
+
+![image](https://github.com/user-attachments/assets/64b5bfb0-ccd4-42ce-9f1e-91aa31231eb5)
+
+# Rocky and Ubuntu Ansible Setup
+* Updated my inventory.yml to reflect what each needs and set vars
+
+![image](https://github.com/user-attachments/assets/96a24ba8-58ed-4780-8ef6-aa2185a5408b)
+
+![image](https://github.com/user-attachments/assets/66f7a742-a89d-4a44-b5d1-e7647fdd9c47)
+
+* Created an ssh key on the deployer account with `ssh-keygen -t rsa -b 4096 "deployer@xubuntu-wan"`
+# Rocky Playbook
 
 
-# Post Provisioning Rocky-1-3 with Ansible
+# Ubuntu Playbook
