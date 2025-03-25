@@ -5,7 +5,7 @@
 
 ![image](https://github.com/user-attachments/assets/5b4738fe-f2ae-495e-ace9-6ab442358e31)
 
-# DHCP on fw-blue1 and a static (or dynamic) route on 480-fw
+# [DHCP on fw-blue1](https://github.com/lpcyber1/SYS480/blob/main/Playbooks/Milestone-7/blue1-dhcp.yml) and a static (or dynamic) route on 480-fw 
 * Command to create static route on 480-fw `set protocol static route 10.0.5.0/24 next-hop 10.0.17.200`
 
 ![image](https://github.com/user-attachments/assets/ed008085-aef7-4d2e-a2b3-b800490128d0)
@@ -38,7 +38,7 @@
 ![image](https://github.com/user-attachments/assets/64b5bfb0-ccd4-42ce-9f1e-91aa31231eb5)
 
 # Rocky and Ubuntu Ansible Setup
-* Updated my inventory.yml to reflect what each needs and set vars
+* Updated my [inventory.yml](https://github.com/lpcyber1/SYS480/blob/main/Playbooks/inventory.yml) to reflect what each needs and set vars
 
 ![image](https://github.com/user-attachments/assets/96a24ba8-58ed-4780-8ef6-aa2185a5408b)
 
@@ -48,7 +48,7 @@
 
 ![image](https://github.com/user-attachments/assets/fcd9c596-2c52-4852-a04e-c476b7213103)
 
-# Rocky Playbook
+# [Rocky Playbook](https://github.com/lpcyber1/SYS480/blob/main/Playbooks/Milestone-7/rocky-setup.yml)
 
 
-# Ubuntu Playbook
+# [Ubuntu Playbook](https://github.com/lpcyber1/SYS480/blob/main/Playbooks/Milestone-7/ubuntu-setup.yml)
