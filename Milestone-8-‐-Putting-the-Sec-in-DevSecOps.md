@@ -5,6 +5,7 @@
 
 ## Ran Ubuntu-Setup playbook on it
 
+![image](https://github.com/user-attachments/assets/a31f5fbb-69d0-46de-8726-5dd731397fa6)
 
 ## Playbook for Splunk Enterprise 
 
