@@ -7,9 +7,17 @@
 
 ![image](https://github.com/user-attachments/assets/a31f5fbb-69d0-46de-8726-5dd731397fa6)
 
-## Playbook for Splunk Enterprise 
+# Splunk Server Setup on splunk-server
+## Successful Run
 
-# Splunk Universal Forwarder Setup
+![image](https://github.com/user-attachments/assets/0f044570-a8da-4641-9252-2a9d71ac8d43)
+
+![image](https://github.com/user-attachments/assets/9517b73b-d487-487a-a948-ae07fa416803)
+
+# Splunk Universal Forwarder Setup on blue1-fw
+## Successful Run
+
+![image](https://github.com/user-attachments/assets/1b06932a-4949-44f6-87a6-5822c47cf7fc)
 
 
 # Demo Video and Ansible Playbooks
