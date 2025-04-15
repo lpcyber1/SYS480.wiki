@@ -18,9 +18,12 @@
 
 ![image](https://github.com/user-attachments/assets/7543f7f9-9f7f-4abc-a40b-b85b39381901)
 
+* Set the IP 
 
+![image](https://github.com/user-attachments/assets/212ec919-3b59-4138-840b-9cd317f840f5)
 
 # ADDS Deployment over Ansible
+* Sucessfull playbook run
 
 
 # Demo Video
