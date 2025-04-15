@@ -1,6 +1,7 @@
 # Create a new function in 480-utils that can set a static ip of for windows systems using the Invoke-VMScript powercli function
 * Added the new function
 
+![image](https://github.com/user-attachments/assets/bc6c2360-29ba-4fcf-8de0-bc6bcbef23d4)
 
 # Server Core Linked Clone & Static IP
 ## Server Core Base VM
@@ -16,7 +17,6 @@
 * Used 480-utils to create the linked clone, set the network, and power it on
 
 ![image](https://github.com/user-attachments/assets/7543f7f9-9f7f-4abc-a40b-b85b39381901)
-
 
 
 
