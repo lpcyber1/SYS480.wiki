@@ -21,4 +21,6 @@
 
 ![image](https://github.com/user-attachments/assets/c14e23b2-9cbf-4330-bb10-f134f921f9b7)
 
-# Demo Video and Ansible Playbooks
+# [Demo Video](https://drive.google.com/file/d/199cuTOR-RuCPwdN2dcyFeB6BEY5WMOFn/view?usp=sharing)
+
+# [Playbooks](https://github.com/lpcyber1/SYS480/tree/main/Playbooks/Milestone-8)
