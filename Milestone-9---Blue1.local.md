@@ -25,7 +25,10 @@
 # ADDS Deployment over Ansible
 * Sucessfull playbook run
 
+![image](https://github.com/user-attachments/assets/91292a06-c472-4ece-9dfb-e5b1b71b19df)
 
 # Demo Video
-# Playbooks
-# 480-utils Code
+
+# [Playbooks](https://github.com/lpcyber1/SYS480/tree/main/Playbooks/Milestone-9)
+
+# [Code](https://github.com/lpcyber1/SYS480/tree/main/Modules)
