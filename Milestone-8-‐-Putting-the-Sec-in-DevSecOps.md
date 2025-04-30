@@ -14,10 +14,11 @@
 
 ![image](https://github.com/user-attachments/assets/9517b73b-d487-487a-a948-ae07fa416803)
 
-# Splunk Universal Forwarder Setup on blue1-fw
+# Splunk Universal Forwarder Setup on Blue Ubuntu VMs
 ## Successful Run
 
 ![image](https://github.com/user-attachments/assets/1b06932a-4949-44f6-87a6-5822c47cf7fc)
 
+![image](https://github.com/user-attachments/assets/c14e23b2-9cbf-4330-bb10-f134f921f9b7)
 
 # Demo Video and Ansible Playbooks
